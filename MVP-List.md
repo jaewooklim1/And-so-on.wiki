@@ -31,6 +31,8 @@ And-so-on is a clone of the most popular shopping website online, Amazon.
 
 * All users, regardless of login, will be able to add things to their cart.
 * Cart will sum up the price of all items and then update price accordingly.
+
+8. Production README (0.5 days)
      
 
 

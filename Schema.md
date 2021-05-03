@@ -33,6 +33,7 @@
 # product reviews
 
 | owner | string | not null, primary key |
+| --- | --- | --- |
 | rating | integer | not null |
 | body | string | not null |
 | username | string | not null |
@@ -48,6 +49,7 @@
 # products_in_cart
 
 | id | string | not null |
+| --- | --- | --- |
 | quantity | float | not null |
 | product_id | integer | not null, foreign key |
 | created_at | datetime | not null

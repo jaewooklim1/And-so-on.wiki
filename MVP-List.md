@@ -17,6 +17,7 @@ And-so-on is a clone of the most popular shopping website online, Amazon.
 # 4. Search (2 days)
 
 * Users, regardless of logged in or not, are able to look for products based on name, category, rating, price, etc
+* Main search bar is on top. After a search is complete, the left hand side will have filters that will filter out or sort by ratings, price, etc.
 
 # 5. Product Page (2 days)
 

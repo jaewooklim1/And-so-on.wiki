@@ -90,6 +90,7 @@ products: {
 },
   session: {
     currentUserId: 15,
+    itemsInCart: 4
 },
 errors: {
     login: ["Your username/password combination is incorrect. Please try again"],

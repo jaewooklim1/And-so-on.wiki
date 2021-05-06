@@ -14,6 +14,11 @@
     * `SessionForm`
 *  `/signup`
     * `SessionForm`
+* `/users/:userId`
+   * `UserInfo`
+   * `OwnedProducts`
+      * `ProductIndex`
+         * `ProductIndexItem`
 * `/products/:productId`
    * `ProductDetails`
    * `ProductIndex`
@@ -24,5 +29,6 @@
    * `ReviewDetails`
    * `ReviewIndex`
       * `ReviewIndexItem`
+
 
 

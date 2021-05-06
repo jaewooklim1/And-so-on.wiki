@@ -8,7 +8,7 @@
 
 # Either:
 
-* `/explore`
+* `/search`
    * `SearchBar`
 *  `/login`
     * `SessionForm`

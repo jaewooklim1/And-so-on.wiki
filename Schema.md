@@ -11,7 +11,7 @@
 | updated_at | datetime | not null__
 
 * index on `email, unique: true`
-* index on `name`
+* index on `username`
 * index on `session_token, unique: true`
 
 # products

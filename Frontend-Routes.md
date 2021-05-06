@@ -5,5 +5,24 @@
         * `Footer`
 
 ***
-The following routes which will be defined in the App will render the components as [Main Component]. 
+
+# Either:
+
+* `/explore`
+   * `SearchBar`
+*  `/login`
+    * `SessionForm`
+*  `/signup`
+    * `SessionForm`
+* `/products/:productId`
+   * `ProductDetails`
+   * `ProductIndex`
+      * `ProductIndexItem`
+   * `ReviewIndex`
+      * `ReviewIndexItem`
+* `/reviews/:reviewId`
+   * `ReviewDetails`
+   * `ReviewIndex`
+      * `ReviewIndexItem`
+
 

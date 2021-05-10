@@ -8,7 +8,7 @@
 * `GET /api/users/:id` - returns info about the user
 * `POST /api/users` - signs up a new user
 * `GET /api/product_reviews/:product_id/users` - returns list of users that reviewed a particular product
-* `GET /api/users/:owner_id/:id` - shows a particular product that a particular user manages or owns
+* `GET /api/users/:owner_id/` - shows a particular product that a particular user manages or owns
 
 ### session
 

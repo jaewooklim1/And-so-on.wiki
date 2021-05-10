@@ -30,6 +30,7 @@ products: {
         id: 2, 
         title: "hot wheels car",
         owner_id: 3,
+        product_info: "is a toy for a child",
         price: "$5.99"
         category: "children's toys",
         inventory: "24",    
@@ -38,6 +39,7 @@ products: {
         id: 3,
         title: "Logitech Keyboard",         
         owner_id: 5,
+        product_info: "USB keyboard made by logitech. RGB"
         price: "$75.99"
         category: "computer accessories",
         inventory: "154",   
@@ -46,6 +48,7 @@ products: {
         id: 4,
         title: "pack of 12: face masks",         
         owner_id: 6,
+        product_info: "helps stop spread of germs"
         price: "$15.99"
         category: "health and well-being",
         inventory: "152,154",   
@@ -57,6 +60,7 @@ products: {
         rating: 3/10,
         body: "this hamster water bottle didn't work well at all. Broken on arrival",
         username: "hamsterguy151"
+        created_at: "01/14/2021"
         user_id: 25,
         product_id: 15,             
       },
@@ -65,6 +69,7 @@ products: {
         rating: 9/10,
         body: "The speakers I ordered worked fantastically. Almost blew out my eardrums with the solid bass. A+++++",
         username: "ihavetinnitus151"
+        created_at: "05/05/2020"
         user_id: 16,
         product_id: 52,    
      },

@@ -78,14 +78,17 @@ products: {
      1: {
         quantity: 1,
         product_id: 5,
+        user_id: 3
      },
      2: {
         quantity: 51,
         product_id: 2,
+        user_id: 5
      },
      3: {
         quantity: 15,
         product_id: 62,
+        user_id: 1
      },
    },
 },
